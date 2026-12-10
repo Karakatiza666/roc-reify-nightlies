@@ -1,9 +1,8 @@
 name: Build and package roc
 description: >-
   Builds one roc binary for one platform and mode, checks it, runs
-  hello_world_test.roc with it, then packages and uploads the archive. The gate
-  job and the build-and-package matrix both use this action, so the gate builds
-  exactly what every matrix leg builds.
+  hello_world_test.roc with it, then packages and uploads the archive. The
+  build-and-package matrix uses this action for every leg.
 
 # The caller checks out this repo to nightlies-repo/ before it uses the action:
 # the action itself lives there, and it reads hello_world_test.roc from there.
